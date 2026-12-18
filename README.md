@@ -2,4 +2,4 @@
 
 Site en HTML et CSS, sans dépendance.
 
-En ligne : https://anicetsalanon.github.io/Mon-portifolio/
+En ligne : https://anicetsalanon.github.io/Mon-portfolio/
