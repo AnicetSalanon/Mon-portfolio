@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anicet Salanon, portfolio</title>
+<meta name="description" content="Portfolio d'Anicet Salanon : sites et applications web, projets réalisés et en cours.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15140f);--ink:light-dark(#17150d,#f6f2e4);--soft:light-dark(#57523f,#bdb69f);--sun:light-dark(#ffcd2e,#e9b511);--on:#17150d;--blue:light-dark(#1d3fe0,#93a7ff);--line:light-dark(#dcd8ca,#3a372b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Rethink Sans",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
+h1,h2,h3{line-height:1.05;margin:0;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,46px)}h3{font-size:clamp(26px,3.6vw,34px)}p{margin:0;max-width:62ch}
+img{display:block;width:100%;height:auto}
+a{color:var(--blue);font-weight:700;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.win{background:#17150d;border-radius:10px;padding:22px 5px 5px;position:relative;box-shadow:0 14px 34px #0004}
+.win::before{content:"";position:absolute;left:12px;top:8px;width:7px;height:7px;border-radius:50%;background:#ffcd2e;box-shadow:13px 0 #fff,26px 0 #93a7ff}
+.win img{border-radius:5px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sun);color:var(--on);overflow:clip}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
+nav b{font-weight:800}nav div{display:flex;gap:clamp(8px,2.4vw,28px)}
+nav a{color:inherit;text-decoration:none;padding:10px 0;font-weight:500}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(44px,7vw,90px)}
+h1{font-size:clamp(50px,8.4vw,98px);line-height:.94;letter-spacing:-.04em}
+.top p{font-size:clamp(18px,2.1vw,21px);line-height:1.45;margin:22px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.b{min-height:48px;padding:11px 22px;border-radius:8px;text-decoration:none;background:#17150d;color:#fff}
+.b.o{background:none;color:#17150d;box-shadow:inset 0 0 0 2px #17150d}
+.hero :focus-visible{outline-color:#17150d}
+.pile{position:relative;aspect-ratio:1/.86}
+.pile .win{position:absolute;width:66%;transition:transform .25s}
+.pile .win:hover{transform:translateY(-8px)}
+.pile .win:nth-child(1){left:0;top:5%;width:56%}.pile .win:nth-child(2){left:5%;top:32%;width:56%}
+.pile .moi{position:absolute;right:0;top:0;width:60%;border-radius:12px;box-shadow:0 14px 34px #0004}
+.pile .win:nth-child(4){left:0;bottom:0;width:54%}
+@media(max-width:640px){.top{grid-template-columns:minmax(0,1fr)}nav b{display:none}nav div{width:100%;justify-content:space-between}nav a{white-space:nowrap}nav a[href='#formation']{display:none}}
+</style>
+<header class="hero"><div class="in">
+<nav aria-label="Navigation"><b>Anicet Salanon</b><div><a href="#projets">Projets</a><a href="#en-cours">En cours</a><a href="#competences">Compétences</a><a href="#formation">Formation</a><a href="#contact">Contact</a></div></nav>
+<div class="top">
+<div><h1>Anicet Salanon</h1>
+<p>Étudiant en Bachelor 1 Informatique et développement, je crée des sites et des applications web, de l'interface à la base de données. Vous avez un projet ? Parlons-en.</p>
+<div class="btns"><a class="b" href="#projets">Voir mes projets</a><a class="b o" href="https://github.com/AnicetSalanon">Mon GitHub</a></div></div>
+<div class="pile">
+<a class="win" href="#cafe"><img src="cafe.jpg" width="1200" height="720" alt="Café Mirabelle"></a>
+<a class="win" href="#campus"><img src="campus-troc.jpg" width="1200" height="720" alt="Campus Troc"></a>
+<img class="moi" src="anicet.jpg" width="800" height="1000" alt="Portrait d'Anicet Salanon">
+<a class="win" href="#revieweo"><img src="revieweo.jpg" width="1200" height="720" alt="Revieweo"></a>
+</div></div></div></header>
+
+<style>
+section{padding-block:clamp(48px,7vw,92px)}
+article{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(22px,4vw,54px);align-items:center;margin-top:clamp(40px,6vw,76px);scroll-margin-top:20px}
+@media(min-width:761px){article:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}article:nth-of-type(even)>.win{order:2}}
+.tech{color:var(--soft);font-weight:500;margin:8px 0 14px}
+article ul{padding-left:20px;margin:14px 0 18px}article li{margin-bottom:6px}
+@media(max-width:760px){article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section id="projets"><div class="in"><h2>Mes projets</h2>
+
+<article id="revieweo"><div class="win"><img src="revieweo.jpg" width="1200" height="720" alt="Accueil de Revieweo : critique à la une et catalogue de séries"></div>
+<div><h3>Revieweo</h3><p class="tech">PHP 8, MySQL, JavaScript, Bootstrap 5, projet à cinq</p>
+<p>Une plateforme où l'on lit, aime et publie des critiques de séries TV. J'étais chef de projet et développeur principal.</p>
+<ul><li>Publication, modification et suppression des critiques</li><li>Tableau de bord : nombre de critiques, likes reçus, note moyenne</li><li>Design « salle de cinéma » et animations</li><li>Organisation de l'équipe et du dépôt GitHub</li></ul>
+<a href="https://github.com/AnicetSalanon/revieweo">Code de Revieweo</a></div></article>
+
+<article id="campus"><div class="win"><img src="campus-troc.jpg" width="1200" height="720" alt="Accueil de Campus Troc : recherche, catégories et dernières annonces"></div>
+<div><h3>Campus Troc</h3><p class="tech">PHP 8, MySQL, architecture MVC, projet à cinq</p>
+<p>Un site d'annonces entre étudiants pour vendre, donner ou échanger. J'ai développé toute la partie compte.</p>
+<ul><li>Inscription, connexion, déconnexion et page « Mon compte »</li><li>Contrôle des droits : visiteur, membre, auteur, administrateur</li><li>Mots de passe hachés et requêtes préparées</li></ul>
+<a href="https://github.com/AnicetSalanon/Campus_Troc">Code de Campus Troc</a></div></article>
+
+<article id="jeu"><div class="win"><img src="jeu.jpg" width="1200" height="720" alt="Scène de la forêt du jeu, avec le texte et deux choix"></div>
+<div><h3>Le jeu dont vous êtes le héros</h3><p class="tech">HTML, CSS, JavaScript sans framework</p>
+<p>Un jeu d'aventure dans le navigateur : retrouver la fille du forgeron, enlevée par un ogre.</p>
+<ul><li>Des choix qui changent l'histoire et plusieurs fins</li><li>Un inventaire et des énigmes qui décident du combat final</li><li>Des sons de victoire et de défaite</li></ul>
+<a href="https://github.com/AnicetSalanon/Le-jeu-dont-je-suis-le-H-ro">Code du jeu</a></div></article>
+
+<article id="cafe"><div class="win"><img src="cafe.jpg" width="1200" height="720" alt="Accueil du site Café Mirabelle"></div>
+<div><h3>Café Mirabelle</h3><p class="tech">HTML, CSS</p>
+<p>Le site vitrine d'un café de quartier fictif : carte, galerie, horaires et réservation.</p>
+<ul><li>Images en trois tailles pour un chargement rapide sur mobile</li><li>Lien d'accès direct au contenu pour l'accessibilité</li></ul>
+<a href="https://github.com/AnicetSalanon/caf-mirabelle">Code de Café Mirabelle</a></div></article>
+</div></section>
+
+
+<style>
+.cours{background:#17150d;color:#f6f2e4}
+.cours .in>p{font-size:19px;margin-top:14px;color:#d9d2bb}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,4vw,56px);margin-top:clamp(32px,4vw,52px)}
+.cours .win{background:#39362a;box-shadow:none}.cours h3{margin-top:24px}
+.cours .tech{color:#bdb69f}.cours ul{padding-left:20px;margin:14px 0 0}.cours li{margin-bottom:6px}
+.etat{display:inline-block;background:#ffcd2e;color:#17150d;font-weight:700;font-size:15px;border-radius:6px;padding:4px 10px;margin-top:16px}
+.duo .reste{margin-top:14px;color:#d9d2bb}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="cours" id="en-cours"><div class="in"><h2>Projets en cours</h2>
+<p>Deux plateformes pour le Bénin que je développe en ce moment. Elles ne sont pas encore finalisées ni en ligne.</p>
+<div class="duo">
+<div id="tickevent"><div class="win"><img src="tickevent.jpg" width="1200" height="720" alt="Accueil de Tickevent : « Vis le Bénin en live » et événements à venir"></div>
+<h3>Tickevent</h3><p class="tech">PHP, MySQL, JavaScript, modèle MVC sans framework</p>
+<p>Une billetterie en ligne pour les concerts, festivals et conférences au Bénin.</p>
+<ul><li>Réservation de billets avec un QR code signé</li><li>Contrôle à l'entrée : chaque billet n'est accepté qu'une fois</li><li>Espaces client, promoteur, contrôleur et administrateur</li></ul>
+<span class="etat">En cours, non finalisé</span><p class="reste">Paiement encore en mode simulation.</p></div>
+<div id="se-loger"><div class="win"><img src="se-loger.jpg" width="1200" height="720" alt="Liste d'annonces de Se loger au Bénin avec filtres de recherche"></div>
+<h3>Se loger au Bénin</h3><p class="tech">PHP 8, MySQL, JavaScript, modèle MVC sans framework</p>
+<p>Des logements et des parcelles à louer ou à acheter, proposés uniquement par des agences immobilières vérifiées.</p>
+<ul><li>Recherche par commune, quartier, type de bien et budget</li><li>Vérification des agences et modération des annonces</li><li>Carte, avis des visiteurs et séjours de courte durée</li></ul>
+<span class="etat">En cours, non finalisé</span><p class="reste">Mise en ligne à préparer.</p></div>
+</div><p style="font-size:15px;margin-top:36px">Les captures montrent des données de démonstration.</p></div></section>
+
+<style>
+.two{border-top:1px solid var(--line)}
+.two .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(44px,6vw,80px)}
+dl{margin:26px 0 0}dl div{padding:14px 0;border-top:1px solid var(--line)}dt{color:var(--soft)}dd{margin:2px 0 0;font-size:20px;font-weight:700;line-height:1.35}
+dd.l{font-size:17px;font-weight:400}.s{font-size:clamp(24px,3vw,30px);margin-top:44px}#formation p{margin-top:12px}
+@media(max-width:760px){.two .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="two"><div class="in">
+<div id="competences"><h2>Compétences</h2><dl>
+<div><dt>Interface</dt><dd>HTML5, CSS3, JavaScript, Bootstrap</dd></div>
+<div><dt>Serveur</dt><dd>PHP 8, PDO, modèle MVC</dd></div>
+<div><dt>Données</dt><dd>MySQL, modélisation MCD et MLD</dd></div>
+<div><dt>Programmation</dt><dd>Algorithmique, langage C</dd></div>
+<div><dt>Outils</dt><dd>Git, GitHub, VS Code, WampServer</dd></div>
+<div><dt>Réseau et bureautique</dt><dd>Cisco Packet Tracer, Word, Excel, Access</dd></div></dl></div>
+<div id="formation"><h2>Formation</h2><dl>
+<div><dt>En cours</dt><dd>Bachelor Informatique et développement, 1re année</dd><dd class="l">IPSSI</dd></div>
+<div><dt>2021 à 2025</dt><dd>DTI IMI</dd><dd class="l">Lycée technique FM Coulibaly</dd></div></dl>
+<h2 class="s">Centres d'intérêt</h2><p>Football, musique et voyage.</p></div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--sun);color:var(--on);padding-block:clamp(48px,7vw,88px)}
+footer p{font-size:20px;margin:16px 0 26px}footer .b{display:inline-block}
+</style>
+<footer id="contact"><div class="in"><h2>Un projet à me confier ?</h2><p>Décrivez-moi votre besoin par e-mail. Mon code est visible sur GitHub.</p><div class="btns"><a class="b" href="mailto:m.salanon@ecole-ipssi.net">m.salanon@ecole-ipssi.net</a><a class="b o" href="https://github.com/AnicetSalanon">github.com/AnicetSalanon</a></div></div></footer>
+</body></html>
